@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Team Task Manager</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container" id="container">
+
+  <!-- App Description -->
+  <div class="app-description fade-in">
+    <h1>Team Task Manager</h1>
+    <p>Organize your team tasks efficiently. Create, assign, and track tasks, upload attachments, and collaborate in real-time. Simple, clean, and professional.</p>
+  </div>
+
+  <!-- Login Form -->
+  <div id="loginForm" class="form-card fade-in">
+    <h2>Login</h2>
+    <input type="text" id="username" placeholder="Username">
+    <input type="password" id="password" placeholder="Password">
+    <button id="loginBtn" class="btn">Login</button>
+    <button class="btn google-btn">Login with Gmail</button>
+    <p class="small-text">Don't have an account? <a href="#" id="showRegisterLink">Register</a></p>
+  </div>
+
+  <!-- Register Form -->
+  <div id="registerForm" class="form-card fade-in" style="display:none;">
+    <h2>Register</h2>
+    <input type="text" id="regUsername" placeholder="Username">
+    <input type="password" id="regPassword" placeholder="Password">
+    <button id="registerBtn" class="btn">Register</button>
+    <button class="btn google-btn">Register with Gmail</button>
+    <p class="small-text">Already have an account? <a href="#" id="showLoginLink">Login</a></p>
+  </div>
+
+  <!-- About / Help Section -->
+  <div class="about-section fade-in">
+    <h2>About / Help</h2>
+    <ul>
+      <li>Create and assign tasks to team members.</li>
+      <li>Track task status: To-Do, In Progress, Done.</li>
+      <li>Upload attachments to tasks.</li>
+      <li>Work collaboratively with your team in real-time.</li>
+      <li>Secure login with username/password or Gmail.</li>
+    </ul>
+  </div>
+
+</div>
+
+<!-- Task Section -->
+<div id="taskSection" class="task-container fade-in" style="display:none;">
+  <header>
+    <h2>Welcome, <span id="userDisplay"></span></h2>
+    <button id="logoutBtn" class="btn logout-btn">Logout</button>
+  </header>
+
+  <div class="task-input">
+    <input type="text" id="taskTitle" placeholder="Task Title">
+    <select id="taskStatus">
+      <option value="To-Do">To-Do</option>
+      <option value="In Progress">In Progress</option>
+      <option value="Done">Done</option>
+    </select>
+    <button id="addTaskBtn" class="btn">Add Task</button>
+  </div>
+
+  <div id="taskList" class="task-list"></div>
+</div>
+  <div class="task-input">
+  <input type="text" id="taskTitle" placeholder="Task Title">
+  <select id="taskStatus">
+    <option value="To-Do">To-Do</option>
+    <option value="In Progress">In Progress</option>
+    <option value="Done">Done</option>
+  </select>
+  <input type="file" id="taskFile">
+  <button id="addTaskBtn" class="btn">Add Task</button>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+
